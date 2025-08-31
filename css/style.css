@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  line-height: 1.5;
+  transition: 2ms ease-in-out;
+}
+
+:root {
+  --White: hsl(0, 0%, 100%);
+  --Light-Grayish-Violet: hsl(270, 20%, 96%); /*(app background)*/
+  --Very-Dark-Desaturated-Violet: hsl(
+    271,
+    36%,
+    24%
+  ); /*(submit button background)*/
+  --Very-Light-Magenta: hsl(289, 100%, 72%); /* (radio button outline) */
+  --Light-Magenta: hsl(293, 100%, 63%);
+  --Light-Violet: hsl(264, 100%, 61%);
+  --Pale-Violet: hsl(276, 100%, 81%); /*(sub-heading at the top of the app UI)*/
+  --Moderate-Violet: hsl(276, 55%, 52%); /*(chat on the left)*/
+  --Desaturated-Dark-Violet: hsl(271, 15%, 43%); /*(chat on the right)*/
+  --Grayish-Blue: hsl(206, 6%, 79%); /*(placeholder text)*/
+  --Very-Dark-Desaturated-Violet: hsl(271, 36%, 24%); /*(main heading)*/
+  --Dark-Grayish-Violet: hsl(270, 7%, 64%); /*(paragraph)*/
+}
+.background-left,
+.background-right {
+  position: absolute;
+  z-index: -1;
+  width: 38.3%;
+  height: 40em;
+  background-image: linear-gradient(
+    var(--Light-Magenta),
+    var(--Moderate-Violet)
+  );
+}
+.background-left {
+  left: -8em;
+  top: 0;
+  border-radius: 0 0 20em 20em;
+}
+
+.background-right {
+  bottom: -8em;
+  right: -10em;
+  bottom: 0;
+  opacity: 0.09;
+  border-radius: 20em 20em 0 0;
+}
+
+.flex-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 5rem;
+}
+
+.right-text {
+  max-width: 28.5em;
+}
+
+.right-text h1 {
+  color: var(--Very-Dark-Desaturated-Violet);
+  font-weight: 400;
+  font-size: 2.4em;
+}
+
+.right-text p {
+  color: var(--Dark-Grayish-Violet);
+  padding-top: 1rem;
+}
+
+.mobile:hover {
+  transform: scale(1.1);
+}
+
+.mobile {
+  transition: 0.7s;
+  width: 18em;
+  margin: 4em 2em 3em;
+  border-radius: 2em;
+  box-shadow: 1px 1px 5px #ccc;
+  border: 0.9em solid var(--White);
+  background-color: var(--White);
+}
+
+.mobile-header {
+  display: flex;
+  align-items: center;
+  padding: 1.5em 0.8em 0.2em;
+  gap: 0.5;
+  width: 16em;
+  background-image: linear-gradient(
+    270deg,
+    var(--Light-Magenta),
+    var(--Light-Violet)
+  );
+  border-radius: 1em 1em 0.5em 0.5em;
+  position: relative;
+}
+
+.header-dock {
+  position: absolute;
+  left: 25%;
+  width: 50%;
+  top: -1px;
+  height: 1em;
+  border-radius: 0 0 1em 1em;
+  background-color: var(--White);
+}
+
+.nav-icon {
+  width: 20px;
+  height: 28px;
+  color: var(--White);
+}
+
+.avatar-img {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--White);
+  border-radius: 50%;
+}
+
+.mobile-header h2 {
+  font-size: 1em;
+  color: var(--White);
+  font-weight: 400;
+}
+
+.mobile-header p {
+  font-size: 0.7rem;
+  color: var(--Pale-Violet);
+}
+
+.nav-icon-dots {
+  margin-left: auto;
+  margin-right: 0.3em;
+  color: var(--White);
+}
+
+.mobile-chat {
+  background-color: var(--Light-Grayish-Violet);
+  border-radius: 0 0 1em 1em;
+  width: 16em;
+  padding: 0.7em;
+}
+.message {
+  max-width: 60%;
+  padding: 0.5em 0.6em;
+  font-size: 0.6em;
+  border-radius: 1em 1em 1em 0.2em;
+  margin-top: 1em;
+}
+
+.first-message,
+.secund-message,
+.sixth-message {
+  background-color: hsl(268 48% 93% / 1);
+  color: var(--Moderate-Violet);
+}
+
+.third-message {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.third-message img {
+  margin: 1em 0.5em 0 auto;
+  width: 4em;
+  height: 4em;
+  border-radius: 0.8em;
+}
+
+.fourth-message,
+.fifth-message {
+  margin: 0 0 0 auto;
+  background-color: var(--White);
+  border-radius: 1em 1em 0.2em 1em;
+  color: var(--Desaturated-Dark-Violet);
+}
+
+.walk-price {
+  display: flex;
+  align-items: center;
+  background-image: linear-gradient(
+    45deg,
+    var(--Light-Magenta),
+    var(--Light-Violet)
+  );
+  color: var(--White);
+  padding: 0.7em;
+  margin: 1em 0;
+}
+
+.radio-button {
+  margin: 0 0.5em 0 0;
+  width: 1.3em;
+  height: 1.3em;
+  border-radius: 50%;
+  border: 2px solid var(--Very-Light-Magenta);
+}
+
+.price {
+  margin-left: 0.9em;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+input {
+  height: 2.5em;
+  padding-left: 1em;
+  width: 100%;
+  border-radius: 2em;
+  border: none;
+}
+
+@media (max-width: 600px) {
+  .flex-box {
+    display: flex;
+    flex-direction: column;
+  }
+  .right-text {
+    text-align: center;
+  }
+  .background-left {
+    left: -11rem;
+    width: 100.3%;
+    height: 640px;
+  }
+  .background-right {
+    display: none;
+  }
+  .right-text {
+    margin-bottom: 3em;
+  }
+}
